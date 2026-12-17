@@ -29,7 +29,7 @@
  */
 import { combineStats, garageAggregate } from "../../achievements/stats";
 import { IDENTITY_SEED } from "../../catalog/identitySeed";
-import { castingKeyFromMattelId } from "@redlineid/protocol";
+import { castingKeyFromMattelId, mattelIdMatchesUid } from "@redlineid/protocol";
 import { setAchievementsPersistence, useAchievementsStore } from "../achievementsStore";
 import { setGaragePersistence, useGarageStore } from "../garageStore";
 import { setIdentityPersistence, useIdentityStore } from "../identityStore";
@@ -400,10 +400,21 @@ function wirePortalBridges(sessionRepo: SessionRepository): void {
   // Learn which casting a tag is whenever a decoded detection carries a Mattel id.
   // This is the only coupling identity adds to the portal path — a pure read of
   // `car.mattelId` → castingKey → identity store (which persists via its sink).
+  //
+  // A tag read can come back truncated or carrying another car's data, which
+  // decodes to a different casting key for the same uid. The Mattel id embeds
+  // the tag's own UID, so only a read whose embedded UID matches the reported
+  // one may replace a link; a read that contradicts it is dropped, and one too
+  // short to check may only fill in a tag that has no link yet.
   const learnIdentity = (uid: string | null, mattelId: string | undefined): void => {
     if (!uid || !mattelId) return;
     const castingKey = castingKeyFromMattelId(mattelId);
-    if (castingKey) useIdentityStore.getState().linkCar(uid, castingKey);
+    if (!castingKey) return;
+    const verified = mattelIdMatchesUid(mattelId, uid);
+    if (verified === false) return;
+    const identity = useIdentityStore.getState();
+    if (verified === null && identity.links[uid]) return;
+    identity.linkCar(uid, castingKey);
   };
 
   let lastUid: string | null = seed.car?.uid ?? null;
