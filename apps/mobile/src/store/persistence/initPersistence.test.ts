@@ -450,4 +450,49 @@ describe("initPersistence", () => {
     expect(useAchievementsStore.getState().unlocked["race-first"]).toBeDefined();
     expect((await achievements.loadUnlocked())["race-first"]).toBeDefined();
   });
+
+  describe("learning a tag's casting from detections", () => {
+    // Hardware-captured id whose embedded tag UID is 2A:7E:A2:F1:62:80.
+    const UID = "2A:7E:A2:F1:62:80";
+    const FULL_ID = "AQBBrl5bAAAGAF0TKZcEKn6i8WKA"; // casting 41ae5e5b
+    const OTHER_CAR_ID = "AQBBtODkAAAGAF0TKZcEESIzRFVm"; // casting 41b4e0e4, UID 11:22:33:44:55:66
+    const TRUNCATED_ID = "AQBBtODk"; // casting 41b4e0e4, no embedded UID
+
+    const detect = (uid: string, mattelId: string) => {
+      const portal = usePortalStore.getState();
+      portal.dispatch({ kind: "carRemoved" });
+      portal.dispatch({ kind: "carDetected", uid, mattelId });
+    };
+
+    it("links a tag whose Mattel id embeds the reported UID", async () => {
+      await initPersistence({});
+      detect(UID, FULL_ID);
+      expect(useIdentityStore.getState().links).toEqual({ [UID]: "41ae5e5b" });
+    });
+
+    it("keeps an identified car identified when a later read is truncated or another car's", async () => {
+      await initPersistence({});
+      detect(UID, FULL_ID);
+      useIdentityStore.getState().identify("41ae5e5b", "70-dodge-charger-r-t");
+
+      detect(UID, TRUNCATED_ID);
+      expect(useIdentityStore.getState().links[UID]).toBe("41ae5e5b");
+      detect(UID, OTHER_CAR_ID);
+      expect(useIdentityStore.getState().links[UID]).toBe("41ae5e5b");
+    });
+
+    it("never links a tag from a read that embeds a different UID", async () => {
+      await initPersistence({});
+      detect(UID, OTHER_CAR_ID);
+      expect(useIdentityStore.getState().links).toEqual({});
+    });
+
+    it("lets a short read fill an unlinked tag, then a verified read correct it", async () => {
+      await initPersistence({});
+      detect(UID, TRUNCATED_ID);
+      expect(useIdentityStore.getState().links[UID]).toBe("41b4e0e4");
+      detect(UID, FULL_ID);
+      expect(useIdentityStore.getState().links[UID]).toBe("41ae5e5b");
+    });
+  });
 });
