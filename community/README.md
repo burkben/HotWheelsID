@@ -67,6 +67,14 @@ Validation rules (enforced by CI):
   casting is **omitted** from the seed (not guessed) and flagged for review — the
   app still lets users identify it manually in the meantime.
 
+## Contributors
+
+Thank you to everyone who has shared their identifications:
+
+- [Myachriis](https://github.com/Myachriis) — the first contribution: a full
+  120-car collection covering 2019 Series 1, most of Series 2, both chase sets
+  and the portal, track-kit and Legends Tour exclusives (December 2026).
+
 ## Regenerating the seed (maintainers)
 
 ```sh
