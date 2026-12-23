@@ -40,8 +40,8 @@ Exactly what the app's Share button emits (schema `redlineid.identity-seed/1`):
   "count": 1,
   "identifications": [
     {
-      "castingKey": "41ae5e5b",
-      "productId": 1101946459,
+      "castingKey": "41abdfbc",
+      "productId": 1101782972,
       "catalogId": "70-dodge-charger-r-t",
       "name": "'70 Dodge Charger R/T",
       "toyNumber": "FXB03"
