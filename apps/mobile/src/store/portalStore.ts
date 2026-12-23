@@ -99,7 +99,7 @@ export const usePortalStore = create<PortalState>((set) => ({
 
         case "serial":
           {
-            const car = { uid: state.car?.uid ?? "", serial: event.serial };
+            const car = { uid: state.car?.uid ?? "", serial: event.serial, mattelId: state.car?.mattelId };
             return {
               car,
               ...(car.uid ? { lastCar: car } : null),
