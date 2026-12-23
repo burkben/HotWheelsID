@@ -22,7 +22,7 @@ overstating which source term controls. Reusers should review the source terms.
 
 ## Hot Wheels id catalog artwork
 
-The app bundles 135 car photographs from the same wiki. They are redistributed
+The app bundles 136 car photographs from the same wiki. They are redistributed
 under the Creative Commons Attribution-ShareAlike terms that Fandom applies to
 user contributions.
 
@@ -45,7 +45,7 @@ Two licensing bases are recorded separately, because they are different claims:
 | Basis | Images | Meaning |
 | --- | --- | --- |
 | `uploader-self` | 92 | The file page carries a `{{Self}}` template — the uploader asserts the photo is their own work, released under CC BY-SA |
-| `wiki-default` | 43 | The file page carries no licensing template. Fandom's Terms of Use license user contributions under CC BY-SA, which is the basis relied on here |
+| `wiki-default` | 44 | The file page carries no licensing template. Fandom's Terms of Use license user contributions under CC BY-SA, which is the basis relied on here |
 
 Neither basis independently verifies that an uploader held the rights they
 granted. If you are a rights holder and object to an image, please open an issue.

@@ -270,11 +270,15 @@ def _row_photo(row: str) -> str | None:
     The id tables embed artwork as ``[[Image:Name.jpg|center|75px]]`` (the legacy
     alias for ``File:``). MediaWiki treats underscores and spaces interchangeably
     in titles, so normalise to spaces to match what the API echoes back.
+
+    Editors sometimes paste a filename copied from a URL, percent-escapes and all
+    (``%2769_Corvette_Racer`` for ``'69 Corvette Racer``). Wikitext accepts that,
+    but the API rejects ``%27`` as an invalid title, so decode it first.
     """
     match = PHOTO_RE.search(row)
     if not match:
         return None
-    name = match.group(1).strip().replace("_", " ")
+    name = urllib.parse.unquote(match.group(1)).strip().replace("_", " ")
     return name or None
 
 

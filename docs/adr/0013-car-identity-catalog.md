@@ -145,7 +145,7 @@ oracle exists; the manual catalog picker stands.
 ## Amendment (2026-07-25): catalog artwork is now bundled
 
 This record originally said the public release does not bundle wiki images, and listed "mirror wiki
-artwork" as rejected. **That decision is superseded.** The app now bundles 135 car photographs.
+artwork" as rejected. **That decision is superseded.** The app now bundles 136 car photographs.
 
 The original objection was never to mirroring itself — it was the absence of per-file provenance
 (consequence bullet above: *"Adding art later requires a separate, reviewable manifest with author,
@@ -161,12 +161,12 @@ unlike Wikimedia Commons it returns only `DateTime`/`ObjectName`.
 - **Manifest:** `apps/mobile/src/catalog/artwork.json` — per image: uploader, licensing basis, file
   page URL, source revision, byte count, and SHA-256
 - **Licensing basis is recorded, not assumed:** 92 images carry an explicit `{{Self}}` template;
-  43 rely on Fandom's site-wide CC BY-SA of user contributions
+  44 rely on Fandom's site-wide CC BY-SA of user contributions
   (`meta=siteinfo&siprop=rightsinfo`). Both permit reuse with attribution, but they are different
   claims, so they are stored distinctly and either group can be pulled independently.
 - **Attribution:** Credits screen (all 18 photographers, license, modifications statement) plus a
   per-photo credit on the car detail screen linking to the original file page.
-- **Coverage:** 135 of 146 catalog entries. The remaining 11 point at a wiki placeholder graphic or
+- **Coverage:** 136 of 146 catalog entries. The remaining 10 point at a wiki placeholder graphic or
   a missing file and keep the neutral emoji tile, so that path stays live.
 
 The offline posture is unchanged, and in fact stronger than the pre-`0013` behaviour: images ship

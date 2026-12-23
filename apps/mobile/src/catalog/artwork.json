@@ -15,7 +15,7 @@
     "modifications": "Renditions are resized to a maximum width of 640px by the Fandom CDN thumbnailer and renamed to the catalog id. Image content is otherwise unaltered.",
     "basisCounts": {
       "uploader-self": 92,
-      "wiki-default": 43
+      "wiki-default": 44
     }
   },
   "uploaders": [
@@ -38,7 +38,7 @@
     "Tikinet",
     "WorpeX"
   ],
-  "imageCount": 135,
+  "imageCount": 136,
   "images": {
     "12-ford-fiesta": {
       "file": "12-ford-fiesta.jpg",
@@ -227,6 +227,16 @@
       "wikiFile": "69 copo camaro id chase.jpg",
       "filePage": "https://hotwheels.fandom.com/wiki/File:69_copo_camaro_id_chase.jpg",
       "uploader": "Justinizawesome05",
+      "licenseBasis": "wiki-default",
+      "licenseTemplate": null
+    },
+    "69-corvette-racer": {
+      "file": "69-corvette-racer.jpg",
+      "bytes": 58595,
+      "sha256": "feeec5ae5a5f0db2263f5c52664fb20298499a8295db175416a289dffbd01920",
+      "wikiFile": "2019 Hot Wheels '69 Corvette Racer id.jpg",
+      "filePage": "https://hotwheels.fandom.com/wiki/File:2019_Hot_Wheels_%2769_Corvette_Racer_id.jpg",
+      "uploader": "Nezz79",
       "licenseBasis": "wiki-default",
       "licenseTemplate": null
     },
