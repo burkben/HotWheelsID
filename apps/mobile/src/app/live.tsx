@@ -12,7 +12,7 @@
  * timing-style rows with a tone tag per event type.
  */
 import { useMemo } from "react";
-import { Platform, Pressable, ScrollView, StyleSheet, View } from "react-native";
+import { Platform, Pressable, ScrollView, Share, StyleSheet, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useRouter } from "expo-router";
 
@@ -54,6 +54,7 @@ export default function LiveScreen() {
   const connection = usePortalStore((s) => s.connection);
   const controlStatus = usePortalStore((s) => s.controlStatus);
   const car = usePortalStore((s) => s.car);
+  const lastCar = usePortalStore((s) => s.lastCar);
   const lastSpeed = usePortalStore((s) => s.lastSpeed);
   const bestMph = usePortalStore((s) => s.bestMph);
   const passes = usePortalStore((s) => s.passes);
@@ -71,6 +72,13 @@ export default function LiveScreen() {
   const isWeb = Platform.OS === "web";
 
   const isLive = connection === "connected";
+
+  // The raw id stays on screen after the car is lifted, so it can still be shared.
+  const tagCar = car?.mattelId ? car : lastCar?.mattelId ? lastCar : null;
+  const shareTagId = () => {
+    if (!tagCar?.mattelId) return;
+    Share.share({ message: tagShareText(tagCar.uid, tagCar.mattelId) }).catch(() => {});
+  };
 
   const summary = useMemo(() => {
     const display = { unit: speedUnit, calibration: speedCalibration };
@@ -164,6 +172,25 @@ export default function LiveScreen() {
           </StatRow>
         </View>
 
+        {tagCar?.mattelId && (
+          <View style={styles.tag}>
+            <RText variant="chip" style={styles.tagTitle}>RAW TAG ID · {tagCar.uid}</RText>
+            <RText selectable style={styles.tagId}>{tagCar.mattelId}</RText>
+            <RText variant="bodySmall" style={styles.tagNote}>
+              The id stored on this car’s tag. It includes the tag’s unique serial, so share it
+              only with someone you trust.
+            </RText>
+            <RaceButton
+              variant="ghost"
+              compact
+              label="COPY OR SHARE TAG ID"
+              accessibilityLabel="Copy or share this car's raw tag ID"
+              onPress={shareTagId}
+              style={styles.tagButton}
+            />
+          </View>
+        )}
+
         <SectionHeader
           title="Event log"
           count={logs.length > 0 ? logs.length : undefined}
@@ -193,6 +220,10 @@ export default function LiveScreen() {
   );
 }
 
+/** Plain-text form of a tag's raw id, as handed to the share sheet. */
+function tagShareText(uid: string, mattelId: string): string {
+  return `Tag UID: ${uid}\nMattel id: ${mattelId}`;
+}
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colorsR.asphalt },
@@ -202,6 +233,11 @@ const styles = StyleSheet.create({
   noticeButton: { marginTop: 4, marginLeft: 4 },
   summary: { gap: 8 },
   summaryText: { color: colorsR.chalk },
+  tag: { backgroundColor: colorsR.pitLane, padding: 14, gap: 6 },
+  tagTitle: { fontSize: 11, lineHeight: 14, color: colorsR.inkSecondary },
+  tagId: { fontFamily: fontR.hudMedium, fontSize: 13, lineHeight: 18, color: colorsR.chalk },
+  tagNote: { color: colorsR.inkMuted },
+  tagButton: { marginTop: 4, alignSelf: "flex-start" },
   clear: { minHeight: 44, minWidth: 44, alignItems: "flex-end", justifyContent: "center" },
   clearText: { fontFamily: fontR.bodySemi, color: colorsR.electric },
   pressed: { opacity: 0.7 },

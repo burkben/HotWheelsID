@@ -73,6 +73,13 @@ describe("portalStore — car identity", () => {
     expect(state().car).toEqual({ uid: "6C:C4:5A:2B:64:81", serial: "1102032557" });
   });
 
+  it("serial keeps the raw Mattel id the detection carried", () => {
+    dispatch({ kind: "carDetected", uid: "2A:7E:A2:F1:62:80", mattelId: "AQBBrl5bAAAGAF0TKZcEKn6i8WKA" });
+    dispatch({ kind: "serial", serial: "1101946459" });
+    expect(state().car?.mattelId).toBe("AQBBrl5bAAAGAF0TKZcEKn6i8WKA");
+    expect(state().lastCar?.mattelId).toBe("AQBBrl5bAAAGAF0TKZcEKn6i8WKA");
+  });
+
   it("serial sets the serial and preserves the known uid", () => {
     dispatch({ kind: "carDetected", uid: "6C:C4:5A:2B:64:81" });
     dispatch({ kind: "serial", serial: "1102032557" });

@@ -90,6 +90,15 @@ export function findCatalogCar(id: string | undefined | null): CatalogCar | unde
   return BY_ID.get(id);
 }
 
+/**
+ * Castings the wiki lists as planned but never sold. No physical car carries
+ * their tag, so the picker leaves them out; {@link findCatalogCar} still
+ * resolves them, so an identification saved earlier keeps its name.
+ */
+export function isUnreleased(car: CatalogCar): boolean {
+  return car.series === "Unreleased";
+}
+
 function norm(s: string): string {
   return s.toLowerCase().trim();
 }
@@ -146,13 +155,15 @@ function toyNumberScore(car: CatalogCar, query: string): number | null {
 
 /**
  * Search the catalog by name / toy number / series / year. An empty query
- * returns the whole catalog (name-sorted) so the picker can show everything.
+ * returns every released car (name-sorted) so the picker can show everything.
+ * Unreleased castings are never returned (see {@link isUnreleased}).
  * Results are ranked by {@link score}, then alphabetically by name.
  */
 export function searchCatalog(query: string, filters: CatalogFilters = {}): CatalogCar[] {
   const q = norm(query);
   const scored: { car: CatalogCar; rank: number }[] = [];
   for (const car of CATALOG) {
+    if (isUnreleased(car)) continue;
     if (filters.year != null && car.year !== filters.year) continue;
     if (filters.wave && car.wave !== filters.wave) continue;
     const rank = filters.toyNumber

@@ -8,6 +8,7 @@ import {
   catalogMeta,
   findCatalogCar,
   normalizeToyNumber,
+  isUnreleased,
   searchCatalog,
 } from "./catalog";
 
@@ -79,9 +80,21 @@ describe("catalogMeta", () => {
 });
 
 describe("searchCatalog", () => {
+  it("leaves unreleased castings out of every search, but still resolves them by id", () => {
+    const unreleased = CATALOG.filter(isUnreleased);
+    expect(unreleased.length).toBeGreaterThan(0);
+    const croc = unreleased.find((car) => car.id === "croc-rod");
+    expect(croc).toBeDefined();
+    expect(searchCatalog("").some(isUnreleased)).toBe(false);
+    expect(searchCatalog("croc rod")).toEqual([]);
+    expect(searchCatalog("unreleased")).toEqual([]);
+    expect(searchCatalog("", { toyNumber: croc?.toyNumber ?? "" })).toEqual([]);
+    expect(findCatalogCar("croc-rod")).toBe(croc);
+  });
+
   it("returns the whole catalog (name-sorted) for an empty query", () => {
     const all = searchCatalog("");
-    expect(all.length).toBe(CATALOG.length);
+    expect(all.length).toBe(CATALOG.filter((car) => !isUnreleased(car)).length);
     expect(all[0].name.localeCompare(all[all.length - 1].name)).toBeLessThanOrEqual(0);
   });
 
