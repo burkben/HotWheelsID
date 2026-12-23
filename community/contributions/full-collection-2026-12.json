@@ -1,0 +1,847 @@
+{ 
+"schema": "redlineid.identity-seed/1", 
+"generatedAt": "2026-12-22T18:00:04.292Z", 
+"count": 120, 
+"identifications": [ 
+{ 
+"castingKey": "41b2c3b6", 
+"productId": 1102234550, 
+"catalogId": "12-ford-fiesta", 
+"name": "'12 Ford Fiesta", 
+"toyNumber": "HBG12" 
+}, 
+{ 
+"castingKey": "41b4e0f8", 
+"productId": 1102373112, 
+"catalogId": "15-dodge-charger-srt-gtd66", 
+"name": "'15 Dodge Charger SRT", 
+"toyNumber": "GTD66" 
+}, 
+{ 
+"castingKey": "41abe068", 
+"productId": 1101783144, 
+"catalogId": "15-dodge-charger-srt", 
+"name": "'15 Dodge Charger SRT", 
+"toyNumber": "FXB32" 
+}, 
+{ 
+"castingKey": "41b2c2db", 
+"productId": 1102234331, 
+"catalogId": "16-bugatti-chiron", 
+"name": "'16 Bugatti Chiron", 
+"toyNumber": "HBG00" 
+}, 
+{ 
+"castingKey": "41b2c4e9", 
+"productId": 1102234857, 
+"catalogId": "16-lamborghini-centenario-roadster", 
+"name": "'16 Lamborghini Centenario Roadster", 
+"toyNumber": "HBF91" 
+}, 
+{ 
+"castingKey": "41abe018", 
+"productId": 1101783064, 
+"catalogId": "17-nissan-gt-r-r35", 
+"name": "'17 Nissan GT-R (R35)", 
+"toyNumber": "FXB13" 
+}, 
+{ 
+"castingKey": "41b2c2f1", 
+"productId": 1102234353, 
+"catalogId": "17-nissan-gt-r-r35-gmk79", 
+"name": "'17 Nissan GT-R (R35)", 
+"toyNumber": "GMK79" 
+}, 
+{ 
+"castingKey": "41b2c2e6", 
+"productId": 1102234342, 
+"catalogId": "19-acura-nsx", 
+"name": "'19 Acura NSX", 
+"toyNumber": "GMK78" 
+}, 
+{ 
+"castingKey": "41b2c507", 
+"productId": 1102234887, 
+"catalogId": "19-ford-ranger-raptor", 
+"name": "'19 Ford Ranger Raptor", 
+"toyNumber": "HBG14" 
+}, 
+{ 
+"castingKey": "41b2c562", 
+"productId": 1102234978, 
+"catalogId": "56-chevy-bel-air", 
+"name": "'56 Chevy Bel Air", 
+"toyNumber": "HBG19" 
+}, 
+{ 
+"castingKey": "41b4e102", 
+"productId": 1102373122, 
+"catalogId": "69-copo-camaro-gtd68", 
+"name": "'69 COPO Camaro", 
+"toyNumber": "GTD68" 
+}, 
+{ 
+"castingKey": "41b2c4c1", 
+"productId": 1102234817, 
+"catalogId": "69-copo-camaro", 
+"name": "'69 COPO Camaro", 
+"toyNumber": "GML22" 
+}, 
+{ 
+"castingKey": "41abe030", 
+"productId": 1101783088, 
+"catalogId": "69-corvette-racer", 
+"name": "'69 Corvette Racer", 
+"toyNumber": "FXB19" 
+}, 
+{ 
+"castingKey": "41abdfbc", 
+"productId": 1101782972, 
+"catalogId": "70-dodge-charger-r-t", 
+"name": "'70 Dodge Charger R/T", 
+"toyNumber": "FXB03" 
+}, 
+{ 
+"castingKey": "41b14d0f", 
+"productId": 1102138639, 
+"catalogId": "70-dodge-charger-r-t-gjp07", 
+"name": "'70 Dodge Charger R/T", 
+"toyNumber": "GJP07" 
+}, 
+{ 
+"castingKey": "41b14d05", 
+"productId": 1102138629, 
+"catalogId": "70-ford-escort-rs1600-gjp05", 
+"name": "'70 Ford Escort RS1600", 
+"toyNumber": "GJP05" 
+}, 
+{ 
+"castingKey": "41abe08d", 
+"productId": 1101783181, 
+"catalogId": "70-ford-escort-rs1600", 
+"name": "'70 Ford Escort RS1600", 
+"toyNumber": "FXB41" 
+}, 
+{ 
+"castingKey": "41abdffc", 
+"productId": 1101783036, 
+"catalogId": "71-lamborghini-miura-p400-sv", 
+"name": "'71 Lamborghini Miura P400 SV", 
+"toyNumber": "FXB06" 
+}, 
+{ 
+"castingKey": "41b2c4ac", 
+"productId": 1102234796, 
+"catalogId": "71-lamborghini-miura-sv", 
+"name": "'71 Lamborghini Miura SV", 
+"toyNumber": "GML20" 
+}, 
+{ 
+"castingKey": "41b2c3ca", 
+"productId": 1102234570, 
+"catalogId": "95-mazda-rx-7-drift", 
+"name": "'95 Mazda RX-7 Drift", 
+"toyNumber": "HBG18" 
+}, 
+{ 
+"castingKey": "41abdff4", 
+"productId": 1101783028, 
+"catalogId": "2014-corvette-c7-r", 
+"name": "2014 Corvette C7.R", 
+"toyNumber": "FXB04" 
+}, 
+{ 
+"castingKey": "41abe020", 
+"productId": 1101783072, 
+"catalogId": "2016-mercedes-amg-gt", 
+"name": "2016 Mercedes-AMG GT", 
+"toyNumber": "FXB15" 
+}, 
+{ 
+"castingKey": "41b2c604", 
+"productId": 1102235140, 
+"catalogId": "2018-honda-civic-type-r", 
+"name": "2018 Honda Civic Type R", 
+"toyNumber": "HBF95" 
+}, 
+{ 
+"castingKey": "41b2c374", 
+"productId": 1102234484, 
+"catalogId": "2020-corvette", 
+"name": "2020 Corvette", 
+"toyNumber": "HBG10" 
+}, 
+{ 
+"castingKey": "41b4e0fd", 
+"productId": 1102373117, 
+"catalogId": "arachnorod-gtd67", 
+"name": "Arachnorod", 
+"toyNumber": "GTD67" 
+}, 
+{ 
+"castingKey": "41abe014", 
+"productId": 1101783060, 
+"catalogId": "arachnorod", 
+"name": "Arachnorod", 
+"toyNumber": "FXB12" 
+}, 
+{ 
+"castingKey": "41b2c2fb", 
+"productId": 1102234363, 
+"catalogId": "asphalt-assault", 
+"name": "Asphalt Assault", 
+"toyNumber": "HBG06" 
+}, 
+{ 
+"castingKey": "41b14cf1", 
+"productId": 1102138609, 
+"catalogId": "aston-martin-one-77-gjp01", 
+"name": "Aston Martin One-77", 
+"toyNumber": "GJP01" 
+}, 
+{ 
+"castingKey": "41abe000", 
+"productId": 1101783040, 
+"catalogId": "aston-martin-one-77", 
+"name": "Aston Martin One-77", 
+"toyNumber": "FXB07" 
+}, 
+{ 
+"castingKey": "41b2c511", 
+"productId": 1102234897, 
+"catalogId": "aston-martin-vantage-gt3", 
+"name": "Aston Martin Vantage GT3", 
+"toyNumber": "HBF97" 
+}, 
+{ 
+"castingKey": "41abe085", 
+"productId": 1101783173, 
+"catalogId": "audi-r8-lms", 
+"name": "Audi R8 LMS", 
+"toyNumber": "FXB39" 
+}, 
+{ 
+"castingKey": "41b2c52f", 
+"productId": 1102234927, 
+"catalogId": "audi-r8-lms-hbf98", 
+"name": "Audi R8 LMS", 
+"toyNumber": "HBF98" 
+}, 
+{ 
+"castingKey": "41abe09a", 
+"productId": 1101783194, 
+"catalogId": "back-to-the-future-time-machine", 
+"name": "Back to the Future Time Machine", 
+"toyNumber": "FXB44" 
+}, 
+{ 
+"castingKey": "41b2c54d", 
+"productId": 1102234957, 
+"catalogId": "batman-arkham-asylum-batmobile", 
+"name": "Batman Arkham Asylum Batmobile", 
+"toyNumber": "HBG04" 
+}, 
+{ 
+"castingKey": "41b2c557", 
+"productId": 1102234967, 
+"catalogId": "batman-classic-tv-series-batmobile", 
+"name": "Batman Classic TV Series Batmobile", 
+"toyNumber": "HBF93" 
+}, 
+{ 
+"castingKey": "41b4e0df", 
+"productId": 1102373087, 
+"catalogId": "batman-arkham-knight-batmobile-gtd61", 
+"name": "Batman: Arkham Knight Batmobile", 
+"toyNumber": "GTD61" 
+}, 
+{ 
+"castingKey": "41abe053", 
+"productId": 1101783123, 
+"catalogId": "batman-arkham-knight-batmobile", 
+"name": "Batman: Arkham Knight Batmobile", 
+"toyNumber": "FXB27" 
+}, 
+{ 
+"castingKey": "41abe057", 
+"productId": 1101783127, 
+"catalogId": "batmobile", 
+"name": "Batmobile", 
+"toyNumber": "FXB28" 
+}, 
+{ 
+"castingKey": "41abe0ad", 
+"productId": 1101783213, 
+"catalogId": "bmw-i8-roadster", 
+"name": "BMW i8 Roadster", 
+"toyNumber": "FXB49" 
+}, 
+{ 
+"castingKey": "41b14d0a", 
+"productId": 1102138634, 
+"catalogId": "bone-shaker-gjp06", 
+"name": "Bone Shaker", 
+"toyNumber": "GJP06" 
+}, 
+{ 
+"castingKey": "41abe0b1", 
+"productId": 1101783217, 
+"catalogId": "bone-shaker", 
+"name": "Bone Shaker", 
+"toyNumber": "FXB50" 
+}, 
+{ 
+"castingKey": "41b61884", 
+"productId": 1102452868, 
+"catalogId": "bone-shaker-gwt05", 
+"name": "Bone Shaker", 
+"toyNumber": "GWT05" 
+}, 
+{ 
+"castingKey": "41b2c395", 
+"productId": 1102234517, 
+"catalogId": "bull-whip", 
+"name": "Bull Whip", 
+"toyNumber": "HBG30" 
+}, 
+{ 
+"castingKey": "41b2c430", 
+"productId": 1102234672, 
+"catalogId": "buns-of-steel", 
+"name": "Buns of Steel", 
+"toyNumber": "HBG17" 
+}, 
+{ 
+"castingKey": "41abe07c", 
+"productId": 1101783164, 
+"catalogId": "custom-15-ford-mustang", 
+"name": "Custom '15 Ford Mustang", 
+"toyNumber": "FXB37" 
+}, 
+{ 
+"castingKey": "41b2c41b", 
+"productId": 1102234651, 
+"catalogId": "custom-18-ford-mustang-gt", 
+"name": "Custom '18 Ford Mustang GT", 
+"toyNumber": "GML07" 
+}, 
+{ 
+"castingKey": "41b2c580", 
+"productId": 1102235008, 
+"catalogId": "custom-67-pontiac-firebird", 
+"name": "Custom '67 Pontiac Firebird", 
+"toyNumber": "HBG15" 
+}, 
+{ 
+"castingKey": "41b2c5fa", 
+"productId": 1102235130, 
+"catalogId": "darth-vader", 
+"name": "Darth Vader", 
+"toyNumber": "GML53" 
+}, 
+{ 
+"castingKey": "41b2c47f", 
+"productId": 1102234751, 
+"catalogId": "driftsta", 
+"name": "Driftsta", 
+"toyNumber": "HBF96" 
+}, 
+{ 
+"castingKey": "41abe05b", 
+"productId": 1101783131, 
+"catalogId": "fiat-500e", 
+"name": "Fiat 500e", 
+"toyNumber": "FXB29" 
+}, 
+{ 
+"castingKey": "41b2c4a0", 
+"productId": 1102234784, 
+"catalogId": "ford-rs200", 
+"name": "Ford RS200", 
+"toyNumber": "HBF88" 
+}, 
+{ 
+"castingKey": "41b2c355", 
+"productId": 1102234453, 
+"catalogId": "gotta-go-2", 
+"name": "Gotta Go 2", 
+"toyNumber": "HBG20" 
+}, 
+{ 
+"castingKey": "41b4e0e4", 
+"productId": 1102373092, 
+"catalogId": "gt-hunter-gtd62", 
+"name": "GT Hunter", 
+"toyNumber": "GTD62" 
+}, 
+{ 
+"castingKey": "41abe078", 
+"productId": 1101783160, 
+"catalogId": "gt-hunter", 
+"name": "GT Hunter", 
+"toyNumber": "FXB36" 
+}, 
+{ 
+"castingKey": "41afae98", 
+"productId": 1102032536, 
+"catalogId": "gt-hunter-fxb53", 
+"name": "GT Hunter", 
+"toyNumber": "FXB53" 
+}, 
+{ 
+"castingKey": "41abe06c", 
+"productId": 1101783148, 
+"catalogId": "hiway-hauler-3-0", 
+"name": "Hiway Hauler 3.0", 
+"toyNumber": "FXB33" 
+}, 
+{ 
+"castingKey": "41abe028", 
+"productId": 1101783080, 
+"catalogId": "huayra-roadster", 
+"name": "Huayra Roadster", 
+"toyNumber": "FXB17" 
+}, 
+{ 
+"castingKey": "41abe09d", 
+"productId": 1101783197, 
+"catalogId": "hw50-concept", 
+"name": "HW50 Concept", 
+"toyNumber": "FXB45" 
+}, 
+{ 
+"castingKey": "41abe064", 
+"productId": 1101783140, 
+"catalogId": "jaguar-i-pace-etrophy", 
+"name": "Jaguar I-Pace eTrophy", 
+"toyNumber": "FXB31" 
+}, 
+{ 
+"castingKey": "41abe0a1", 
+"productId": 1101783201, 
+"catalogId": "jeep-dj-express", 
+"name": "Jeep DJ-Express", 
+"toyNumber": "FXB46" 
+}, 
+{ 
+"castingKey": "41abe091", 
+"productId": 1101783185, 
+"catalogId": "jurassic-park-jeep", 
+"name": "Jurassic Park Jeep", 
+"toyNumber": "FXB42" 
+}, 
+{ 
+"castingKey": "41abe046", 
+"productId": 1101783110, 
+"catalogId": "justice-league-batmobile", 
+"name": "Justice League Batmobile", 
+"toyNumber": "FXB24" 
+}, 
+{ 
+"castingKey": "41b2c543", 
+"productId": 1102234947, 
+"catalogId": "justice-league-batmobile-hbf92", 
+"name": "Justice League Batmobile", 
+"toyNumber": "HBF92" 
+}, 
+{ 
+"castingKey": "41abe089", 
+"productId": 1101783177, 
+"catalogId": "k-i-t-t", 
+"name": "K.I.T.T.", 
+"toyNumber": "FXB40" 
+}, 
+{ 
+"castingKey": "41abe0a9", 
+"productId": 1101783209, 
+"catalogId": "mach-speeder", 
+"name": "Mach Speeder", 
+"toyNumber": "FXB48" 
+}, 
+{ 
+"castingKey": "41b2c360", 
+"productId": 1102234464, 
+"catalogId": "mclaren-senna", 
+"name": "McLaren Senna", 
+"toyNumber": "GMK89" 
+}, 
+{ 
+"castingKey": "41b14cec", 
+"productId": 1102138604, 
+"catalogId": "motosaurus-gjp00", 
+"name": "Motosaurus", 
+"toyNumber": "GJP00" 
+}, 
+{ 
+"castingKey": "41abe008", 
+"productId": 1101783048, 
+"catalogId": "motosaurus", 
+"name": "Motosaurus", 
+"toyNumber": "FXB09" 
+}, 
+{ 
+"castingKey": "41abe0a5", 
+"productId": 1101783205, 
+"catalogId": "night-burner", 
+"name": "Night Burner", 
+"toyNumber": "FXB47" 
+}, 
+{ 
+"castingKey": "41b2c4df", 
+"productId": 1102234847, 
+"catalogId": "night-burner-gml25", 
+"name": "Night Burner", 
+"toyNumber": "GML25" 
+}, 
+{ 
+"castingKey": "41b14d00", 
+"productId": 1102138624, 
+"catalogId": "night-shifter-gjp04", 
+"name": "Night Shifter", 
+"toyNumber": "GJP04" 
+}, 
+{ 
+"castingKey": "41abe070", 
+"productId": 1101783152, 
+"catalogId": "night-shifter", 
+"name": "Night Shifter", 
+"toyNumber": "FXB34" 
+}, 
+{ 
+"castingKey": "41b2c4cb", 
+"productId": 1102234827, 
+"catalogId": "nissan-fairlady-z", 
+"name": "Nissan Fairlady Z", 
+"toyNumber": "HBF89" 
+}, 
+{ 
+"castingKey": "41b2c3d4", 
+"productId": 1102234580, 
+"catalogId": "nissan-silvia-s14-drift", 
+"name": "Nissan Silvia (S14) Drift", 
+"toyNumber": "HBG13" 
+}, 
+{ 
+"castingKey": "41b2c410", 
+"productId": 1102234640, 
+"catalogId": "nissan-skyline-gt-r-bnr34", 
+"name": "Nissan Skyline GT-R (BNR34)", 
+"toyNumber": "HBG07" 
+}, 
+{ 
+"castingKey": "41b89233", 
+"productId": 1102615091, 
+"catalogId": "nissan-skyline-gt-r-bnr34-hcj08", 
+"name": "Nissan Skyline GT-R (BNR34)", 
+"toyNumber": "HCJ08" 
+}, 
+{ 
+"castingKey": "41abe03c", 
+"productId": 1101783100, 
+"catalogId": "oval-drive", 
+"name": "Oval Drive", 
+"toyNumber": "FXB22" 
+}, 
+{ 
+"castingKey": "41b4e0ee", 
+"productId": 1102373102, 
+"catalogId": "pagani-huayra-gtd64", 
+"name": "Pagani Huayra", 
+"toyNumber": "GTD64" 
+}, 
+{ 
+"castingKey": "41b2c37e", 
+"productId": 1102234494, 
+"catalogId": "pagani-huayra", 
+"name": "Pagani Huayra", 
+"toyNumber": "GMK92" 
+}, 
+{ 
+"castingKey": "41b5e050", 
+"productId": 1102438480, 
+"catalogId": "porsche-911-gt3-rs", 
+"name": "Porsche 911 GT3 RS", 
+"toyNumber": "HBG16" 
+}, 
+{ 
+"castingKey": "41b2c36a", 
+"productId": 1102234474, 
+"catalogId": "porsche-918-spyder", 
+"name": "Porsche 918 Spyder", 
+"toyNumber": "HBG09" 
+}, 
+{ 
+"castingKey": "41b4e0f3", 
+"productId": 1102373107, 
+"catalogId": "porsche-taycan-turbo-s-gtd65", 
+"name": "Porsche Taycan Turbo S", 
+"toyNumber": "GTD65" 
+}, 
+{ 
+"castingKey": "41b5e055", 
+"productId": 1102438485, 
+"catalogId": "power-24-gt", 
+"name": "Power 24-GT", 
+"toyNumber": "HBG22" 
+}, 
+{ 
+"castingKey": "41abe042", 
+"productId": 1101783106, 
+"catalogId": "rally-finale", 
+"name": "Rally Finale", 
+"toyNumber": "FXB23" 
+}, 
+{ 
+"castingKey": "41b2c4fd", 
+"productId": 1102234877, 
+"catalogId": "rig-heat", 
+"name": "Rig Heat", 
+"toyNumber": "HBG11" 
+}, 
+{ 
+"castingKey": "41abe0b5", 
+"productId": 1101783221, 
+"catalogId": "rip-rod", 
+"name": "Rip Rod", 
+"toyNumber": "FXB51" 
+}, 
+{ 
+"castingKey": "41abe038", 
+"productId": 1101783096, 
+"catalogId": "rodger-dodger", 
+"name": "Rodger Dodger", 
+"toyNumber": "FXB21" 
+}, 
+{ 
+"castingKey": "41b2c56c", 
+"productId": 1102234988, 
+"catalogId": "rodger-dodger-gml39", 
+"name": "Rodger Dodger", 
+"toyNumber": "GML39" 
+}, 
+{ 
+"castingKey": "41abe00c", 
+"productId": 1101783052, 
+"catalogId": "scorpedo", 
+"name": "Scorpedo", 
+"toyNumber": "FXB10" 
+}, 
+{ 
+"castingKey": "41abe010", 
+"productId": 1101783056, 
+"catalogId": "shark-hammer-2-0", 
+"name": "Shark Hammer 2.0", 
+"toyNumber": "FXB11" 
+}, 
+{ 
+"castingKey": "41abe074", 
+"productId": 1101783156, 
+"catalogId": "solid-muscle", 
+"name": "Solid Muscle", 
+"toyNumber": "FXB35" 
+}, 
+{ 
+"castingKey": "41b2c44a", 
+"productId": 1102234698, 
+"catalogId": "speed-dozer", 
+"name": "Speed Dozer", 
+"toyNumber": "HBG29" 
+}, 
+{ 
+"castingKey": "41abdff8", 
+"productId": 1101783032, 
+"catalogId": "srt-viper-gts-r", 
+"name": "SRT Viper GTS-R", 
+"toyNumber": "FXB05" 
+}, 
+{ 
+"castingKey": "41b2c48c", 
+"productId": 1102234764, 
+"catalogId": "sting-rod-ii", 
+"name": "Sting Rod II", 
+"toyNumber": "HBG02" 
+}, 
+{ 
+"castingKey": "41b2c2cf", 
+"productId": 1102234319, 
+"catalogId": "subaru-brz", 
+"name": "Subaru BRZ", 
+"toyNumber": "HBG01" 
+}, 
+{ 
+"castingKey": "41abe034", 
+"productId": 1101783092, 
+"catalogId": "super-blitzen", 
+"name": "Super Blitzen", 
+"toyNumber": "FXB20" 
+}, 
+{ 
+"castingKey": "41afaead", 
+"productId": 1102032557, 
+"catalogId": "super-blitzen-gfp20", 
+"name": "Super Blitzen", 
+"toyNumber": "GFP20" 
+}, 
+{ 
+"castingKey": "41b2c2c5", 
+"productId": 1102234309, 
+"catalogId": "supercharged", 
+"name": "Supercharged", 
+"toyNumber": "HBG03" 
+}, 
+{ 
+"castingKey": "41b2c28a", 
+"productId": 1102234250, 
+"catalogId": "tankful", 
+"name": "Tankful", 
+"toyNumber": "GMK73" 
+}, 
+{ 
+"castingKey": "41b5e11d", 
+"productId": 1102438685, 
+"catalogId": "tesla-cybertruck", 
+"name": "Tesla Cybertruck", 
+"toyNumber": "HBG21" 
+}, 
+{ 
+"castingKey": "41abe01c", 
+"productId": 1101783068, 
+"catalogId": "tesla-model-s", 
+"name": "Tesla Model S", 
+"toyNumber": "FXB14" 
+}, 
+{ 
+"castingKey": "41abe04f", 
+"productId": 1101783119, 
+"catalogId": "the-dark-knight-batmobile", 
+"name": "The Dark Knight Batmobile", 
+"toyNumber": "FXB26" 
+}, 
+{ 
+"castingKey": "41b2c539", 
+"productId": 1102234937, 
+"catalogId": "the-joker-shaker", 
+"name": "The Joker Shaker", 
+"toyNumber": "HBF99" 
+}, 
+{ 
+"castingKey": "41abe095", 
+"productId": 1101783189, 
+"catalogId": "the-mystery-machine", 
+"name": "The Mystery Machine", 
+"toyNumber": "FXB43" 
+}, 
+{ 
+"castingKey": "41b14cf6", 
+"productId": 1102138614, 
+"catalogId": "time-attaxi-gjp02", 
+"name": "Time Attaxi", 
+"toyNumber": "GJP02" 
+}, 
+{ 
+"castingKey": "41abe060", 
+"productId": 1101783136, 
+"catalogId": "time-attaxi", 
+"name": "Time Attaxi", 
+"toyNumber": "FXB30" 
+}, 
+{ 
+"castingKey": "41b2c3c0", 
+"productId": 1102234560, 
+"catalogId": "time-shifter", 
+"name": "Time Shifter", 
+"toyNumber": "GMK98" 
+}, 
+{ 
+"castingKey": "41b2c4d5", 
+"productId": 1102234837, 
+"catalogId": "track-manga", 
+"name": "Track Manga", 
+"toyNumber": "HBF90" 
+}, 
+{ 
+"castingKey": "41b2c334", 
+"productId": 1102234420, 
+"catalogId": "track-ripper", 
+"name": "Track Ripper", 
+"toyNumber": "GMK85" 
+}, 
+{ 
+"castingKey": "41b14cfb", 
+"productId": 1102138619, 
+"catalogId": "tv-series-batmobile-gjp03", 
+"name": "TV Series Batmobile", 
+"toyNumber": "GJP03" 
+}, 
+{ 
+"castingKey": "41abe04a", 
+"productId": 1101783114, 
+"catalogId": "tv-series-batmobile", 
+"name": "TV Series Batmobile", 
+"toyNumber": "FXB25" 
+}, 
+{ 
+"castingKey": "41b4e0e9", 
+"productId": 1102373097, 
+"catalogId": "twin-mill-gtd63", 
+"name": "Twin Mill", 
+"toyNumber": "GTD63" 
+}, 
+{ 
+"castingKey": "41abe0b9", 
+"productId": 1101783225, 
+"catalogId": "twin-mill", 
+"name": "Twin Mill", 
+"toyNumber": "FXB52" 
+}, 
+{ 
+"castingKey": "41ae5e5b", 
+"productId": 1101946459, 
+"catalogId": "twin-mill-fxb53", 
+"name": "Twin Mill", 
+"toyNumber": "FXB53" 
+}, 
+{ 
+"castingKey": "41b2c425", 
+"productId": 1102234661, 
+"catalogId": "twin-mill-gml08", 
+"name": "Twin Mill", 
+"toyNumber": "GML08" 
+}, 
+{ 
+"castingKey": "41b2c406", 
+"productId": 1102234630, 
+"catalogId": "volkswagen-beetle", 
+"name": "Volkswagen Beetle", 
+"toyNumber": "GML05" 
+}, 
+{ 
+"castingKey": "41abe081", 
+"productId": 1101783169, 
+"catalogId": "volkswagen-t1-gtr", 
+"name": "Volkswagen T1-GTR", 
+"toyNumber": "FXB38" 
+}, 
+{ 
+"castingKey": "41b2c4f3", 
+"productId": 1102234867, 
+"catalogId": "volkswagen-t1-gtr-gml27", 
+"name": "Volkswagen T1-GTR", 
+"toyNumber": "GML27" 
+}, 
+{ 
+"castingKey": "41b2c43c", 
+"productId": 1102234684, 
+"catalogId": "west-coast-flyer", 
+"name": "West Coast Flyer", 
+"toyNumber": "HBG23" 
+}, 
+{ 
+"castingKey": "41b2c34a", 
+"productId": 1102234442, 
+"catalogId": "x-steam", 
+"name": "X-Steam", 
+"toyNumber": "HBG08" 
+} 
+] 
+}
