@@ -85,6 +85,6 @@ If Redline ID brought your portal back to life, star the repository, report issu
 
 ## License
 
-The code is under the [MIT License](LICENSE). The bundled car catalog contains third-party factual metadata with its own source terms, and the app bundles 135 Hot Wheels Wiki car photographs reused under CC BY-SA with per-image credit. Nothing is fetched at runtime. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the in-app **Credits & licenses** screen.
+The code is under the [MIT License](LICENSE). The bundled car catalog contains third-party factual metadata with its own source terms, and the app bundles 136 Hot Wheels Wiki car photographs reused under CC BY-SA with per-image credit. Nothing is fetched at runtime. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the in-app **Credits & licenses** screen.
 
 Redline ID is published by Hyperion Studios LLC. It's an independent project, and is not affiliated with, endorsed by, or sponsored by Mattel, Inc. "Hot Wheels" and "Hot Wheels id" are trademarks of Mattel, Inc., used here only to describe the discontinued hardware this app works with.

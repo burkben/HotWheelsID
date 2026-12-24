@@ -27,6 +27,7 @@ import img_2020_corvette from "../../assets/catalog/2020-corvette.jpg";
 import img_56_chevy_bel_air from "../../assets/catalog/56-chevy-bel-air.jpg";
 import img_69_copo_camaro from "../../assets/catalog/69-copo-camaro.jpg";
 import img_69_copo_camaro_gtd68 from "../../assets/catalog/69-copo-camaro-gtd68.jpg";
+import img_69_corvette_racer from "../../assets/catalog/69-corvette-racer.jpg";
 import img_70_dodge_charger_r_t from "../../assets/catalog/70-dodge-charger-r-t.jpg";
 import img_70_dodge_charger_r_t_gjp07 from "../../assets/catalog/70-dodge-charger-r-t-gjp07.jpg";
 import img_70_ford_escort_rs1600 from "../../assets/catalog/70-ford-escort-rs1600.jpg";
@@ -164,6 +165,7 @@ export const ARTWORK_ASSETS: Readonly<Record<string, ImageSourcePropType>> = {
   "56-chevy-bel-air": img_56_chevy_bel_air,
   "69-copo-camaro": img_69_copo_camaro,
   "69-copo-camaro-gtd68": img_69_copo_camaro_gtd68,
+  "69-corvette-racer": img_69_corvette_racer,
   "70-dodge-charger-r-t": img_70_dodge_charger_r_t,
   "70-dodge-charger-r-t-gjp07": img_70_dodge_charger_r_t_gjp07,
   "70-ford-escort-rs1600": img_70_ford_escort_rs1600,
