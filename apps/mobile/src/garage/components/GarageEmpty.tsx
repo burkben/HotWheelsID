@@ -5,7 +5,7 @@ import { decorative } from '@/components/redline/decorative';
 import { colorsR } from '@/theme/tokens';
 
 /** Empty garage (SPEC §4.7): a motif illustration instead of an emoji. */
-export function GarageEmpty() {
+export function GarageEmpty({ canScan = false }: { canScan?: boolean }) {
   return (
     <View style={styles.empty}>
       <View {...decorative} style={styles.art}>
@@ -15,7 +15,7 @@ export function GarageEmpty() {
         </View>
       </View>
       <RText variant="sectionTitle" accessibilityRole="header" style={styles.title}>No cars yet</RText>
-      <RText style={styles.body}>Your collection lives here. Send a car through the portal.</RText>
+      <RText style={styles.body}>{canScan ? 'Your collection lives here. Send a car through the portal, or scan your cars with this phone.' : 'Your collection lives here. Send a car through the portal.'}</RText>
     </View>
   );
 }

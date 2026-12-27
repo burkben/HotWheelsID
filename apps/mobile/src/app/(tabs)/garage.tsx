@@ -20,6 +20,7 @@ import { filterBySeries, recordHolders, seriesFilters } from '@/garage/series';
 import { GarageBoard } from '@/garage/components/GarageBoard';
 import { useGarageIdentities } from '@/garage/useGarageIdentities';
 import { useLayout } from '@/layout/useLayout';
+import { usePhoneScan } from '@/nfc/usePhoneScan';
 
 export default function GarageScreen() {
   const insets = useSafeAreaInsets();
@@ -30,6 +31,7 @@ export default function GarageScreen() {
   const speedCalibration = useSettingsStore((s) => s.speedCalibration);
 
   const identities = useGarageIdentities(cars);
+  const phoneScan = usePhoneScan();
 
   const [selected, setSelected] = useState<string | null>(null);
   const seriesOf = (car: CarRecord) => identities.get(car.uid)?.series;
@@ -70,6 +72,7 @@ export default function GarageScreen() {
       columns={columns}
       gutter={gutter}
       bottomInset={insets.bottom}
+      scan={phoneScan.supported ? { scanning: phoneScan.scanning, note: phoneScan.note, onPress: phoneScan.toggle } : undefined}
     />
   );
 }

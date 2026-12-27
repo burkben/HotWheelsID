@@ -314,6 +314,23 @@ export interface NdefRecord {
   signature?: Uint8Array;
 }
 
+/**
+ * Decode the payload of an NDEF URI record: one prefix-code byte followed by
+ * the rest of the URI in ASCII. An unknown prefix code contributes nothing.
+ */
+export function ndefUriFromPayload(payload: Uint8Array): string {
+  if (payload.length === 0) return "";
+  return (URI_PREFIXES[payload[0]] ?? "") + parseSerialAscii(payload.slice(1));
+}
+
+/** The base64url Mattel car id from a `https://www.pid.mattel/<id>` URI, if it is one. */
+export function mattelIdFromUri(uri: string): string | undefined {
+  const marker = "pid.mattel/";
+  const idx = uri.indexOf(marker);
+  if (idx < 0) return undefined;
+  return uri.slice(idx + marker.length) || undefined;
+}
+
 /** Decode an NFC NDEF URI record carrying the car identity. */
 export function decodeNdefRecord(data: Uint8Array): NdefRecord {
   if (data.length < 10) return {};
@@ -323,13 +340,10 @@ export function decodeNdefRecord(data: Uint8Array): NdefRecord {
   const result: NdefRecord = {};
 
   if (recordType.length === 1 && recordType[0] === 0x55 /* 'U' */) {
-    const prefix = URI_PREFIXES[data[4]] ?? "";
-    const uriContent = parseSerialAscii(data.slice(5, 4 + payloadLen));
-    const fullUri = prefix + uriContent;
+    const fullUri = ndefUriFromPayload(data.slice(4, 4 + payloadLen));
     result.uri = fullUri;
-    const marker = "pid.mattel/";
-    const idx = fullUri.indexOf(marker);
-    if (idx >= 0) result.mattelId = fullUri.slice(idx + marker.length);
+    const mattelId = mattelIdFromUri(fullUri);
+    if (mattelId) result.mattelId = mattelId;
   }
 
   const ndefEnd = 4 + payloadLen;
