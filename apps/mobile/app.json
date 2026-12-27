@@ -3,7 +3,7 @@
     "name": "Redline ID",
     "slug": "redline-id",
     "owner": "hyperion-studio",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "redlineid",
@@ -64,6 +64,13 @@
             "central"
           ],
           "bluetoothAlwaysPermission": "Redline ID uses Bluetooth to connect to your race portal and read car and speed data."
+        }
+      ],
+      [
+        "react-native-nfc-manager",
+        {
+          "nfcPermission": "Redline ID uses NFC to read your Hot Wheels id cars and add them to your garage.",
+          "includeNdefEntitlement": false
         }
       ],
       "expo-sqlite",

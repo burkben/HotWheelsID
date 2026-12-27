@@ -20,6 +20,7 @@ module.exports = defineConfig([
     files: [
       'src/ble/blePortal.ts',
       'src/ble/mpidBle.ts',
+      'src/nfc/phoneNfc.ts',
       'src/sound/player.ts',
       'src/store/persistence/initPersistence.ts',
     ],

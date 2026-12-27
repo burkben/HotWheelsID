@@ -1,6 +1,6 @@
 import { FlatList, ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
 
-import { FilterChip, RText, ScreenHeader } from '@/components/redline';
+import { FilterChip, RaceButton, RText, ScreenHeader } from '@/components/redline';
 import { colorsR } from '@/theme/tokens';
 import { padGrid } from '../cardModel';
 import type { SeriesFilter } from '../series';
@@ -10,7 +10,14 @@ import { GarageEmpty } from './GarageEmpty';
 const GAP = 12;
 
 /** Store-free Garage layout, shared by the tab and its development fixture. */
-export function GarageBoard({ count, summary, filters, activeSeries, onSelect, cards, columns, gutter, bottomInset }: {
+/** The phone-scan control; omitted on devices that cannot read tags themselves. */
+export interface GarageScanControl {
+  scanning: boolean;
+  note: string | null;
+  onPress: () => void;
+}
+
+export function GarageBoard({ count, summary, filters, activeSeries, onSelect, cards, columns, gutter, bottomInset, scan }: {
   count: number;
   summary: string;
   filters: readonly SeriesFilter[];
@@ -20,6 +27,7 @@ export function GarageBoard({ count, summary, filters, activeSeries, onSelect, c
   columns: number;
   gutter: number;
   bottomInset: number;
+  scan?: GarageScanControl;
 }) {
   const { width } = useWindowDimensions();
   const bayHeight = bayHeightFor((width - gutter * 2 - GAP * (columns - 1)) / columns);
@@ -36,6 +44,18 @@ export function GarageBoard({ count, summary, filters, activeSeries, onSelect, c
             </View>
           }
         />
+        {scan && (
+          <View style={styles.scan}>
+            <RaceButton
+              variant="ghost"
+              compact
+              label={scan.scanning ? 'STOP SCANNING' : 'SCAN CARS WITH PHONE'}
+              accessibilityHint="Reads Hot Wheels id cars with this phone and adds them to your garage"
+              onPress={scan.onPress}
+            />
+            {scan.note != null && <RText variant="bodySmall" accessibilityLiveRegion="polite" style={styles.scanNote}>{scan.note}</RText>}
+          </View>
+        )}
       </View>
 
       {filters.length > 0 && (
@@ -64,7 +84,7 @@ export function GarageBoard({ count, summary, filters, activeSeries, onSelect, c
         ]}
         // Spacers keep a short last row's cards at their column width.
         renderItem={({ item }) => (item ? <GarageCard card={item} bayHeight={bayHeight} /> : <View style={styles.spacer} />)}
-        ListEmptyComponent={<GarageEmpty />}
+        ListEmptyComponent={<GarageEmpty canScan={scan != null} />}
       />
     </View>
   );
@@ -74,6 +94,8 @@ export function GarageBoard({ count, summary, filters, activeSeries, onSelect, c
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colorsR.asphalt },
   header: { paddingBottom: 18 },
+  scan: { marginTop: 14, gap: 8, alignItems: 'flex-start' },
+  scanNote: { color: colorsR.inkSecondary },
   count: { flexDirection: 'row', alignItems: 'baseline', gap: 6 },
   countValue: { fontSize: 40, lineHeight: 40, color: colorsR.flame },
   countLabel: { fontSize: 12, lineHeight: 14, letterSpacing: 1.5, color: colorsR.inkMuted },

@@ -22,10 +22,11 @@ Mattel shut down the Hot Wheels id app on January 1, 2024, and the Race Portal w
 - **Lap races.** Lights-out starts, a lap clock, per-lap splits, results and personal bests.
 - **Race night.** Line up players, assign cars and run a single-elimination tournament.
 - **Garage and history.** Each car is recognized by its id chip and keeps its own records. Sessions, and 13 trophies to hunt, are saved too.
+- **Scan cars with your phone.** On an iPhone, hold a car to the phone to add it to the garage without the portal. One scan session reads car after car.
 - **TV mode.** Mirror the race clock and standings to a TV with AirPlay.
 - **Both portal firmwares.** Works with the original open protocol and the newer encrypted one.
 
-Everything stays on your device. There's no account, analytics, ads or server, and Bluetooth is only used to talk to the portal. Requires iOS 16.4 or later.
+Everything stays on your device. There's no account, analytics, ads or server, Bluetooth is only used to talk to the portal, and NFC only to read a car's id chip. Requires iOS 16.4 or later.
 
 [Website](https://hyperionstudios.org/redline-id/) · [Support](https://hyperionstudios.org/redline-id/support/) · [Privacy policy](https://hyperionstudios.org/redline-id/privacy/) · [Kids' iPad setup with Guided Access](docs/guides/ios-guided-access.md)
 
