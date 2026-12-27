@@ -1,7 +1,7 @@
 {
   "configVersion": 0,
   "apple": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "copyright": "2026 Hyperion Studios LLC",
     "release": {
       "automaticRelease": true
@@ -51,7 +51,8 @@
             "store/apple/screenshot/en-US/APP_IPAD_PRO_3GEN_129/05-every-car.png",
             "store/apple/screenshot/en-US/APP_IPAD_PRO_3GEN_129/06-trophies.png"
           ]
-        }
+        },
+        "releaseNotes": "- Cars can now identify themselves on scan, thanks to community-contributed data covering 120 castings.\n- Fixed a bug where rescanning an identified car could turn it back into an unidentified one.\n- The Live screen now shows the raw tag ID, with an option to copy or share it.\n- Unreleased cars no longer appear in the car picker.\n- Added the missing photo for the '69 Corvette Racer."
       }
     },
     "categories": [
